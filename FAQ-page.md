@@ -42,5 +42,5 @@ A.7: There are different options, depending on how precise you want to be:
 - Turn on the `debug` and `esTrace` flags. This assumes that you can see & review the APIs response. The `debug` messages will provide additional data about whether the baseline was successful, what was calculated and whether the baseline or the "flat sla" was used as the ultimate threshold.
 - Run queries directly against elasticsearch. You can use the "Dev Tools" tab in Kibana. This requires some knowledge of the Lucene query language but you can copy the "SEARCH query" from the `esTrace` output.
 
-**Q.8  config.yaml parameters info
-'**common parameters**' section in the documentation of the API: https://github.com/godaddy/timings/blob/master/README.md#common-parameters-navtiming-usertiming-and-apitiming
+**Q.8:  config.yaml parameters info
+A.8:'**common parameters**' section in the documentation of the API: https://github.com/godaddy/timings/blob/master/README.md#common-parameters-navtiming-usertiming-and-apitiming
