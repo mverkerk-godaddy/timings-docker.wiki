@@ -44,3 +44,6 @@ A.7: There are different options, depending on how precise you want to be:
 
 **Q.8:  config.yaml parameters info**  
 A.8:'**common parameters**' section in the documentation of the API: https://github.com/godaddy/timings/blob/master/README.md#common-parameters-navtiming-usertiming-and-apitiming
+
+**Q.9: WARNING: The HOSTNAME variable is not set. Defaulting to a blank string**  
+A.9: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/3
