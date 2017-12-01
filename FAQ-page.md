@@ -50,3 +50,8 @@ A.9: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/
 
 **Q.10 elasticsearch exited with code 1, timings exited with code 124**  
 A.10: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/4
+
+**Q.11 import script `import.py` running from docker host vs inside elasticsearch container**  
+A.11: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/5
+
+
