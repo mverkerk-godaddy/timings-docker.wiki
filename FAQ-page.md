@@ -47,3 +47,6 @@ A.8:'**common parameters**' section in the documentation of the API: https://git
 
 **Q.9: WARNING: The HOSTNAME variable is not set. Defaulting to a blank string**  
 A.9: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/3
+
+**Q.10 elasticsearch exited with code 1, timings exited with code 124**  
+A.10: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/4
