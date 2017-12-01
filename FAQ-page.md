@@ -54,4 +54,6 @@ A.10: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker
 **Q.11 import script `import.py` running from docker host vs inside elasticsearch container**  
 A.11: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/5
 
+**Q.12 How & where the results get saved**  
+A.12: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/6
 
