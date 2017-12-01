@@ -61,3 +61,5 @@ A.12: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker
 A.13: stop container, delete container and delete respective image.
 Refer to solution https://github.com/Verkurkie/timings-docker/issues/12#issuecomment-347225262
 
+**Q.14 Is is possible to capture just one of the element load time in waterfall**  
+A.14: https://github.com/Verkurkie/timings-docker/issues/8#issuecomment-341485001
