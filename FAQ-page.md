@@ -57,3 +57,7 @@ A.11: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker
 **Q.12 How & where the results get saved**  
 A.12: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/6
 
+**Q.13 Steps to do after fetching new code change**  
+A.13: stop container, delete container and delete respective image.
+Refer to solution https://github.com/Verkurkie/timings-docker/issues/12#issuecomment-347225262
+
