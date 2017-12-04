@@ -65,6 +65,6 @@ A.13: stop container, delete container and delete respective image.
 **Q.14 Is is possible to capture just one of the element load time in waterfall**  
 A.14: https://github.com/Verkurkie/timings-docker/issues/8#issuecomment-341485001
 
-**Q.15 baseline Parameters
+**Q.15 baseline Parameters**  
 A.15: https://github.com/godaddy/timings/wiki/The-baseline-parameter
 
