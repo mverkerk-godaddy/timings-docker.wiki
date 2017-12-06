@@ -48,33 +48,33 @@ A.8:'**common parameters**' section in the documentation of the API: https://git
 **Q.9: WARNING: The HOSTNAME variable is not set. Defaulting to a blank string**  
 A.9: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/3
 
-**Q.10 elasticsearch exited with code 1, timings exited with code 124**  
+**Q.10: elasticsearch exited with code 1, timings exited with code 124**  
 A.10: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/4
 
-**Q.11 import script `import.py` running from docker host vs inside elasticsearch container**  
+**Q.11: import script `import.py` running from docker host vs inside elasticsearch container**  
 A.11: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/5
 
-**Q.12 How & where the results get saved**  
+**Q.12: How & where the results get saved**  
 A.12: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/6
 
-**Q.13 Steps to do after fetching new code change**  
+**Q.13: Steps to do after fetching new code change**  
 A.13: stop container, delete container and delete respective image.
 * Refer to solution https://github.com/Verkurkie/timings-docker/issues/12#issuecomment-347225262
 * https://github.com/Verkurkie/timings-docker/issues/8#issuecomment-342291158
 
-**Q.14 Is is possible to capture just one of the element load time in waterfall**  
+**Q.14: Is is possible to capture just one of the element load time in waterfall**  
 A.14: https://github.com/Verkurkie/timings-docker/issues/8#issuecomment-341485001
 
-**Q.15 baseline Parameters**  
+**Q.15: baseline Parameters**  
 A.15: https://github.com/godaddy/timings/wiki/The-baseline-parameter
 
-**Q.16 waterfall data is not matching between kibana and chrome browser**  
+**Q.16: waterfall data is not matching between kibana and chrome browser**  
 A.16: https://github.com/Verkurkie/timings-docker/issues/15
 
-**Q.17 Updating your docker compose environment**  
+**Q.17: Updating your docker compose environment**  
 A.17 https://github.com/Verkurkie/timings-docker/wiki/Updating-your-docker-compose-environment
 
-**Q.18 Check version of timings container version**  
+**Q.18: Check version of timings container version**  
 A.18 check current version of container
 - https://hub.docker.com/r/mverkerk/timings/tags/
 - Goto http://localhost/ > click on /health end point > Click on Try it out > 
