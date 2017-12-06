@@ -75,5 +75,7 @@ A.16: https://github.com/Verkurkie/timings-docker/issues/15
 A.17 https://github.com/Verkurkie/timings-docker/wiki/Updating-your-docker-compose-environment
 
 **Q.18 Check version of timings container version**  
-A.18 https://hub.docker.com/r/mverkerk/timings/tags/
-Goto http://localhost/ > click on /health end point > Click on Try it out > click on Execute > check version number in response body
+A.18 check current version of container
+- https://hub.docker.com/r/mverkerk/timings/tags/
+- Goto http://localhost/ > click on /health end point > Click on Try it out > 
+  click on Execute > check version number in response body
