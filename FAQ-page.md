@@ -70,3 +70,6 @@ A.15: https://github.com/godaddy/timings/wiki/The-baseline-parameter
 
 **Q.16 waterfall data is not matching between kibana and chrome browser**  
 A.16: https://github.com/Verkurkie/timings-docker/issues/15
+
+**Q.17 Updating your docker compose environment**  
+A.17 https://github.com/Verkurkie/timings-docker/wiki/Updating-your-docker-compose-environment
