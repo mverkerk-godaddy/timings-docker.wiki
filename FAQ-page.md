@@ -80,7 +80,7 @@ A.18: check current version of container
 - Goto http://localhost/ > click on /health end point > Click on Try it out > 
   click on Execute > check version number in response body
 
-**Q.19: timings command, how to use ?**
+**Q.19: timings command, how to use ?**  
 A.19: The timings command is only used in the NPM install method
 - https://github.com/godaddy/timings/issues/3#issuecomment-350959898
 
