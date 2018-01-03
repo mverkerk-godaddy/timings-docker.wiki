@@ -84,7 +84,7 @@ A.18: check current version of container
 A.19: The timings command is only used in the NPM install method
 - https://github.com/godaddy/timings/issues/3#issuecomment-350959898
 
-**Q.20: Website Perceived Performnace**
+**Q.20: Website Perceived Performnace**  
 A.20: https://github.com/godaddy/timings/issues/9
 
 
