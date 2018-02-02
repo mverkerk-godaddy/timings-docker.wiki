@@ -87,6 +87,7 @@ A.19: The timings command is only used in the NPM install method
 **Q.20: Website Perceived Performnace**  
 A.20: https://github.com/godaddy/timings/issues/9
 
-
+**Q.21: Which data is captured by "inject_code" from browser ?**  
+A.21: https://github.com/godaddy/timings/issues/18
 
 
