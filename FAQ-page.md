@@ -90,6 +90,6 @@ A.20: https://github.com/godaddy/timings/issues/9
 **Q.21: Which data is captured by "inject_code" from browser ?**  
 A.21: https://github.com/godaddy/timings/issues/18
 
-**Q.22: waterfall link points to localhost instead of IP Address of kibana**
+**Q.22: waterfall link points to localhost instead of IP Address of kibana**  
 A.22: You need to fix this through kibana settings. 
 - https://github.com/Verkurkie/timings-docker/issues/23     
