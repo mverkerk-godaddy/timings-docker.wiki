@@ -93,3 +93,6 @@ A.21: https://github.com/godaddy/timings/issues/18
 **Q.22: waterfall link points to localhost instead of IP Address of kibana**  
 A.22: You need to fix this through kibana settings. 
 - https://github.com/Verkurkie/timings-docker/issues/23     
+
+**Q.23: Capturing performance data on various network speed & mobile browsers**  
+A.23 Refer to comment https://github.com/godaddy/timings/issues/17#issuecomment-362664588
