@@ -84,8 +84,9 @@ A.18: check current version of container
 A.19: The timings command is only used in the NPM install method
 - https://github.com/godaddy/timings/issues/3#issuecomment-350959898
 
-**Q.20: Website Perceived Performnace**  
+**Q.20: Website Perceived Performnace & tips for improving pageLoadTime**  
 A.20: https://github.com/godaddy/timings/issues/9
+- Refer to comment dated 22nd Dec 2017
 
 **Q.21: Which data is captured by "inject_code" from browser ?**  
 A.21: https://github.com/godaddy/timings/issues/18
