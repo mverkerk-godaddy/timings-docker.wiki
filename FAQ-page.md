@@ -54,6 +54,9 @@ A.10: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker
 **Q.11: import script `import.py` running from docker host vs inside elasticsearch container**  
 A.11: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/5
 
+  >> UPDATE, the import.py script is now obsolete. The API will check for presence of 
+     Kibana items on startup and import as needed
+
 **Q.12: How & where the results get saved**  
 A.12: Refer to solution mentioned in https://github.com/Verkurkie/timings-docker/issues/6
 
